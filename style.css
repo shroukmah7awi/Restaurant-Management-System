@@ -1,0 +1,262 @@
+
+#home {
+    display: flex;
+   
+    justify-content: space-between;
+    
+}
+
+ul{
+    list-style:none;
+}
+a{
+    text-decoration: none;
+}
+
+#home ul{
+    display: flex;
+  margin-right: 100px;
+
+}
+
+#home img{
+    width: 80px;
+    margin-left: 100px;
+}
+
+#home ul li a { 
+    padding: 15px 20px;
+    color: aliceblue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     
+
+}
+#home ul li a:hover
+{
+  border-bottom: 2px solid #e4b95b;
+}
+
+header 
+{
+    height: 100vh;
+    background: url("Steam-and-Smoke-in-Food-Photography.jpg.webp") center center/cover no-repeat ;
+}
+div.content{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+height: 75%;
+
+}
+header .content h1{
+font-size: 40px;
+color: rgb(251, 248, 248);
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+padding-bottom: 1px ;
+}
+header .content p{
+font-size: 20px 20px;
+color: white;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+padding-bottom: 180px;
+}
+header*{
+    z-index: 100;
+}
+
+
+
+
+
+/*-------------------------------------------------------------------------*/
+
+
+/*abuot*/
+#about {
+  height: 80vh;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#about h2
+{
+ font-size: 40px;
+color: 383848;
+text-align:center;
+margin-top: 150px;
+}
+#about p
+{
+  font-size: 25px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  text-align: center;
+  margin-left: 300;
+  margin-right: 300;
+
+}
+
+#about img
+{
+  margin-left: 450px;
+  margin-bottom: 30px;
+}
+
+
+/*------------------------------------------------------------------------*/
+#Menu
+{
+    padding: 30px;
+}
+#Menu h2 
+{
+font-size: 40px;
+color: 383848;
+text-align: center;
+margin-top:110px;
+margin-bottom: auto;
+}
+
+h3, p{
+    color: 383848;
+}
+
+#menu {
+    background: #f4f2ed;
+    padding: 5rem 0;
+  }
+  
+  #menu .title h2 {
+    color: #383848;
+  }
+  #menu .title p {
+    color: #9a9a9a;
+    font-weight: 500;
+  }
+  
+  #menu .menu-items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  #menu .menu-items .menu-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px;
+  }
+  
+  #menu .menu-items .menu-item img {
+    width: 80px;
+    margin-right: 20px;
+    border-radius: 50%;
+  }
+  
+  #menu .menu-items .menu-item h3 {
+    color: #383848;
+    border-bottom: 1px dashed #c2bdbd;
+    padding-bottom: 10px;
+    position: relative;
+  }
+  
+  #menu .menu-items .menu-item span {
+    position: absolute;
+    right: 0px;
+    top: 0;
+  }
+  
+  #menu .menu-items .menu-item p {
+    margin-top: 10px;
+  }
+  
+  #menu .btn {
+    display: block;
+    margin: auto;
+    border: none;
+    margin-top: 30px;
+  }
+  
+  
+ 
+/*----------------------------------------------------------------------------*/
+
+
+#contact {
+  background: #f4f2ed;
+  padding: 5rem 0;
+}
+
+#contact .container {
+  max-width: 900px;
+}
+
+#contact .contact-content {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+#contact .contact-info {
+  width: 50%;
+}
+
+#contact .contact-info div {
+  margin: 30px 0;
+  line-height: 1.7;
+}
+
+#contact .contact-info h3 {
+  font-size: 28px;
+  color: #383848;
+  margin-bottom: 10px;
+}
+
+#contact .contact-info p {
+  color: #9a9a9a;
+}
+
+#contact .contact-info p i {
+  color: #e4b95b;
+  margin-right: 5px;
+}
+
+#contact .contact-info a i {
+  color: #fff;
+  background: #383848;
+  padding: 10px;
+  font-size: 20px;
+  border-radius: 50%;
+}
+
+#contact .contact-info a i:hover {
+  background-color: #e4b95b;
+  color: #383848;
+}
+
+form {
+  width: 50%;
+}
+
+form input,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 20px 15px;
+  margin: 20px 0;
+  border: none;
+  background-color: #e3e2dd;
+}
+
+form input:focus,
+textarea:focus {
+  outline: none;
+}
+
+form button {
+  color: #fff;
+}
+
