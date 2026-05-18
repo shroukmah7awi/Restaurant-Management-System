@@ -41,7 +41,7 @@ This project represents a fictional restaurant with a clean UI, showcasing menu 
 ## 🚀 How to Run
 
 1. Download or clone the repository  
-2. Open `index.html` in any browser  
+2. Open `ٌRestuarant.html` in any browser  
 3. Explore the website 🎉  
 
 ---
